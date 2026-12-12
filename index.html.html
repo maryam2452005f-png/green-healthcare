@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>Green Healthcare – الرعاية الصحية الخضراء</title>
+<meta name="claude:search" content="Bilingual Arabic and English educational site about sustainable healthcare and energy efficiency in medical imaging (MRI, CT, X-ray, ultrasound). Includes an energy calculator, a 10-question quiz, green hospital ideas and a references list. Illustrated hero with a hospital, MRI ring and solar panels; home page of topic cards, each topic on its own page with back and next buttons; green healthcare dashboard look.">
+<meta name="description" content="Green Healthcare: educational platform on sustainable medical imaging and hospital energy efficiency.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--p:#167A59;--s:#20A477;--mint:#E9F7F0;--blue:#EAF3FB;--bg:#fff;--dk:#18332C;--tx:#18332C;--mu:#4b665d;--card:#fff;--bd:#d5e8df;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0f1f1a;--tx:#e6f4ee;--mu:#9bb8ac;--card:#162a23;--mint:#17302a;--blue:#14262d;--bd:#27443a}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0f1f1a;--tx:#e6f4ee;--mu:#9bb8ac;--card:#162a23;--mint:#17302a;--blue:#14262d;--bd:#27443a}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:calc(70px + env(safe-area-inset-top,0px))}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.7 "Segoe UI",Tahoma,"Noto Naskh Arabic",system-ui,sans-serif}
+h1,h2,h3{line-height:1.3;margin:.2em 0 .5em}h2{font-size:clamp(1.5rem,3vw,2.1rem)}
+nav{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--bd);display:flex;gap:6px;align-items:center;padding:8px 14px;padding-top:calc(8px + env(safe-area-inset-top,0px));overflow-x:auto}
+nav b{color:var(--p);white-space:nowrap;margin-inline-end:8px}
+nav a{white-space:nowrap;color:var(--tx);text-decoration:none;padding:6px 10px;border-radius:99px;font-size:.88rem}
+nav a:hover,nav a:focus-visible{background:var(--mint);outline:2px solid var(--s)}
+button,input{font:inherit}
+.btn{background:var(--p);color:#fff;border:0;border-radius:99px;padding:10px 20px;cursor:pointer;text-decoration:none;display:inline-block}
+.btn:hover{background:var(--s)}.btn.o{background:transparent;color:var(--p);border:2px solid var(--p)}
+.sm{padding:5px 12px;font-size:.85rem;flex:none}
+nav input{border:1px solid var(--bd);background:var(--card);color:var(--tx);border-radius:99px;padding:5px 12px;width:130px;flex:none}
+.hero{background:linear-gradient(135deg,var(--dk),var(--p) 60%,var(--s));color:#fff;padding:70px 20px;position:relative;overflow:hidden}
+.hero>div{max-width:1000px;margin:auto;position:relative}.hero h1{font-size:clamp(1.8rem,4.5vw,3rem)}
+.hero p{max-width:640px;font-size:1.1rem}.hero .btn.o{color:#fff;border-color:#fff}.hero .btn.w{background:#fff;color:var(--p)}
+.leaf{position:absolute;font-size:3rem;opacity:.25;animation:fl 6s ease-in-out infinite}
+@keyframes fl{50%{transform:translateY(-18px) rotate(12deg)}}
+.hico{font-size:2.4rem;letter-spacing:.4rem;margin:12px 0}
+section{padding:56px 20px}section:nth-of-type(even){background:var(--mint)}
+.w{max-width:1000px;margin:auto}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:18px;padding:18px;box-shadow:0 6px 18px rgba(24,51,44,.07);transition:transform .2s}
+.card:hover{transform:translateY(-3px)}.ic{font-size:2rem}
+.mu{color:var(--mu)}ul{padding-inline-start:1.2em;margin:.4em 0}
+.warn{background:#fff4d6;color:#5a4300;border-inline-start:5px solid #e0a800;padding:12px 16px;border-radius:10px;margin:14px 0}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}.tabs button{border:1px solid var(--p);background:transparent;color:var(--tx);border-radius:99px;padding:6px 16px;cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--p);color:#fff}
+table{border-collapse:collapse;width:100%;min-width:560px}th,td{border:1px solid var(--bd);padding:8px 10px;text-align:start;vertical-align:top}
+th{background:var(--blue);cursor:pointer}td.hl,th.hl{background:var(--mint);outline:2px solid var(--s)}.ov{overflow-x:auto}
+.sys{cursor:pointer;border:2px solid var(--bd);border-radius:14px;padding:12px;background:var(--card);color:var(--tx);text-align:start}
+.sys.d{border-color:var(--p)}.sys.i{border-color:#2b7cb8}.sys[aria-pressed=true]{background:var(--mint)}
+.tag{font-size:.78rem;padding:2px 10px;border-radius:99px;background:var(--p);color:#fff}.tag.i{background:#2b7cb8}
+.big{font-size:3rem;font-weight:700;color:var(--p)}
+.rv{opacity:0;transform:translateY(14px);transition:.6s}.rv.on{opacity:1;transform:none}
+label{display:block;margin:10px 0 4px}input[type=number]{width:100%;padding:9px;border:1px solid var(--bd);border-radius:10px;background:var(--card);color:var(--tx)}
+.bar{height:26px;border-radius:8px;background:linear-gradient(90deg,var(--p),var(--s));color:#fff;padding:0 10px;margin:6px 0;transition:width .4s;white-space:nowrap;font-size:.85rem;line-height:26px}
+.opt{display:block;width:100%;text-align:start;margin:6px 0;padding:10px 14px;border-radius:12px;border:1px solid var(--bd);background:var(--card);color:var(--tx);cursor:pointer}
+.opt:hover:not(:disabled){border-color:var(--s)}.opt.ok{background:#cdeedd;color:#0b3b27;border-color:#20A477}.opt.no{background:#fbd9d9;color:#5a1010;border-color:#c33}
+.prog{height:8px;background:var(--bd);border-radius:9px;overflow:hidden}.prog i{display:block;height:100%;background:var(--s);transition:width .3s}
+footer{background:var(--dk);color:#fff;text-align:center;padding:30px 20px}
+#top{position:fixed;inset-inline-end:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));display:none;z-index:30}
+a{color:var(--p)}a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--s);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+body{font-family:"Cairo","Segoe UI",Tahoma,sans-serif;font-size:17px}
+nav{background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(12px);box-shadow:0 4px 20px rgba(24,51,44,.08);border-bottom:0}
+nav b{font-weight:800;font-size:1.05rem}
+nav a{font-weight:600;transition:.2s}nav a:hover{background:var(--p);color:#fff}
+.btn{box-shadow:0 8px 20px rgba(22,122,89,.3);font-weight:700;transition:.2s}.btn:hover{transform:translateY(-2px)}
+.hero{background:radial-gradient(circle at 85% 20%,rgba(255,255,255,.18),transparent 40%),linear-gradient(135deg,#0f2a22,var(--p) 55%,var(--s));padding:70px 20px 130px;clip-path:ellipse(150% 100% at 50% 0)}
+.hero>div.hg{max-width:1100px;display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center}
+.hero h1{font-weight:800;letter-spacing:-.01em}.hero .btn{margin-top:10px}
+.slg{margin-top:26px;padding:10px 18px;border-radius:14px;background:rgba(255,255,255,.14);display:inline-block;font-weight:600}
+.hs{width:100%;max-width:430px;justify-self:center;animation:fl 7s ease-in-out infinite;filter:drop-shadow(0 20px 30px rgba(0,0,0,.25))}
+.ecg{stroke-dasharray:320;animation:dr 3s linear infinite}@keyframes dr{from{stroke-dashoffset:320}to{stroke-dashoffset:-320}}
+@media (max-width:760px){.hero>div.hg{grid-template-columns:1fr}.hs{max-width:300px}}
+section{padding:72px 20px;background:radial-gradient(circle at 4% 100%,rgba(43,124,184,.08),transparent 38%),var(--bg)}
+section:nth-of-type(even){background:radial-gradient(circle at 94% 0,rgba(32,164,119,.16),transparent 42%),var(--mint)}
+h2{font-weight:800;position:relative;padding-bottom:14px}
+h2::after{content:"";position:absolute;bottom:0;inset-inline-start:0;width:64px;height:5px;border-radius:9px;background:linear-gradient(90deg,var(--p),var(--s))}
+.card{border-radius:22px;border:1px solid var(--bd);position:relative;overflow:hidden;box-shadow:0 10px 30px rgba(24,51,44,.08);transition:.25s}
+.card::before{content:"";position:absolute;top:0;inset-inline:0;height:5px;background:linear-gradient(90deg,var(--p),var(--s),#2b7cb8);opacity:.85}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(22,122,89,.2)}
+.ic{width:60px;height:60px;border-radius:18px;display:grid;place-items:center;font-size:1.9rem;background:linear-gradient(135deg,var(--mint),var(--blue));margin-bottom:8px;transition:.3s}
+.card:hover .ic{transform:rotate(-8deg) scale(1.1)}
+.big{background:linear-gradient(90deg,var(--p),#2b7cb8);-webkit-background-clip:text;background-clip:text;color:transparent;font-size:4rem;font-weight:800}
+.tabs button{font-weight:600;transition:.2s}.tabs button:hover{background:var(--mint)}
+.warn{border-radius:16px;box-shadow:0 6px 18px rgba(224,168,0,.2);font-weight:600}
+table{border-radius:16px;overflow:hidden;box-shadow:0 8px 24px rgba(24,51,44,.08)}
+tr:nth-child(even) td{background:color-mix(in srgb,var(--mint) 55%,transparent)}
+th{background:linear-gradient(135deg,var(--p),var(--s));color:#fff}th:first-child{background:var(--dk)}th.hl{outline-color:#ffd76a}
+.sys{border-radius:18px;transition:.2s;box-shadow:0 6px 16px rgba(24,51,44,.06)}.sys:hover{transform:translateY(-3px)}.sys[aria-pressed=true]{box-shadow:0 0 0 3px var(--s)}
+.bar{border-radius:99px;height:30px;line-height:30px}
+.opt{border-radius:14px;padding:12px 16px;transition:.2s}.opt:hover:not(:disabled){transform:translateX(4px);background:var(--mint)}
+.prog{height:10px}.prog i{background:linear-gradient(90deg,var(--p),var(--s))}
+footer{background:linear-gradient(135deg,#0f2a22,var(--p));padding:44px 20px;font-weight:600}
+#top{width:48px;height:48px;border-radius:50%;padding:0}
+@media (max-width:600px){section{padding:52px 16px}.big{font-size:3rem}}
+.back{margin-bottom:20px}.pager{display:flex;justify-content:space-between;gap:10px;margin-top:40px}
+nav a[aria-current]{background:var(--p);color:#fff}
+.hmc{text-decoration:none;color:var(--tx);text-align:center;padding:30px 18px}.hmc .ic{margin:0 auto 12px;width:76px;height:76px;font-size:2.5rem}
+#hm{padding-top:44px}
+</style>
+</head>
+<body>
+<nav id="nav"></nav>
+<main id="app"></main>
+<button class="btn" id="top" aria-label="Back to top">↑</button>
+<script>
+const L={
+en:{dir:"ltr",nav:["Home","About Sustainability","Medical Imaging","Energy Solutions","Environmental Impact","Green Hospitals","Energy Calculator","Quiz","References"],sr:"Search…",lang:"العربية",
+h1:"Green Healthcare: Building a Sustainable Future for Medical Imaging",sub:"Discover how sustainable healthcare practices can reduce energy consumption, minimize environmental impact, and improve the efficiency of medical imaging departments.",b1:"Explore Sustainability",b2:"Discover Energy Solutions",slogan:"Better Healthcare, Lower Energy, Greener Future.",
+why:"Why it matters",whyp:"Hospitals run around the clock, and imaging departments depend on power-hungry equipment and the cooling that supports it. Saving energy there lowers costs and emissions, but never at the expense of patient safety or diagnostic quality.",
+aT:"Understanding Healthcare Sustainability",aW:"What is healthcare sustainability?",aWp:"It is the balance between:",bal:["Environmental protection","Efficient energy consumption","Patient safety","High-quality medical services","Economic sustainability"],aI:"Why is it important?",imp:["Rising energy use in hospitals","Environmental impact of healthcare facilities","Carbon emissions","Energy needs of medical equipment","The need for resilient health systems"],pT:"Three pillars",
+pil:[["🌍","Environmental","Cut emissions, waste and resource use."],["💰","Economic","Lower energy bills and equipment life-cycle costs."],["🤝","Social","Protect patients and staff, and give communities reliable care."]],
+iT:"Sustainability in Medical Imaging",ex:"Key points",so:"Sustainability solutions",
+warn:"⚠ MRI magnets and cryogenic systems must never be switched off without following the manufacturer-approved procedure.",
+mods:[["MRI","🧲",["Uses a lot of electricity overall","Superconducting magnets must stay cold and run continuously","Cooling and HVAC add significant load","Energy use differs between scanning and standby modes"],["Optimize room cooling","Monitor electricity use","Use manufacturer-approved energy-saving modes","Preventive maintenance","Avoid unnecessary downtime"]],
+["CT","🌀",["Electricity is used during scanning and in standby","Energy needs depend on the scanner model","Repeated examinations add to environmental impact"],["Optimize scanning protocols","Avoid unnecessary repeat scans","Appropriate power management","Preventive maintenance","Efficient workflow"]],
+["X-ray","🩻",["Energy needs depend on the equipment type","Digital imaging replaces film and processing chemicals","Less printing means less waste"],["Digital image storage","Electronic reporting","Reduce paper and film","Proper shutdown procedures"]],
+["Ultrasound","📡",["Generally lower electricity requirements","Portable devices are available","Standby power still counts","Lifespan depends on care and maintenance"],["Energy-efficient devices","Proper battery management","Preventive maintenance","Responsible use"]]],
+cT:"Qualitative comparison (click a column)",cn:"No exact kWh figures are shown: consumption varies by model and use. Check the manufacturer’s specifications.",
+ch:["","MRI","CT","X-ray","Ultrasound"],cr:[["Ionizing radiation","No","Yes","Yes","No"],["Continuous power need","Yes (magnet cooling)","Standby modes","Lower","Low, portable options"],["Cooling / HVAC demand","High","Significant","Moderate","Low"],["Main saving lever","Approved energy modes, HVAC","Protocols, avoid repeats","Digital workflow","Battery care, maintenance"]],
+eT:"Where is energy used in an imaging department?",eD:"Direct equipment energy is used by the machines themselves. Supporting infrastructure energy powers what keeps them running: cooling, ventilation, lighting, IT. Click a system.",
+sys:[["Imaging scanners","d","Energy used directly while scanning and in standby."],["Air conditioning & ventilation","i","Keeps rooms and equipment within required conditions."],["Cooling systems","i","Chillers and cooling circuits, vital for MRI."],["Lighting","i","Reducible with efficient lighting and controls."],["Computers & workstations","d","Reporting and acquisition stations."],["PACS & storage","i","Servers and data centers storing images."]],dl:"Direct equipment",il:"Supporting infrastructure",
+sT:"How Can We Reduce Energy Consumption in Healthcare?",bn:"Environmental benefit",ap:"Hospital application",
+str:[["💡","Smart Energy Management","Monitor consumption and find unnecessary use.","Lower electricity demand","Sub-metering for imaging rooms"],["⚙️","Efficient Equipment Operation","Use approved standby and sleep modes.","Less idle consumption","Written shutdown/standby policy"],["❄️","HVAC Optimization","Improve cooling and ventilation without compromising clinical needs.","Lower cooling load","Review set points with engineers"],["🔧","Preventive Maintenance","Maintain scanners, cooling and electrical equipment.","Fewer failures, longer lifespan","Scheduled service plans"],["🖥️","Digital Transformation","Reduce printing and film.","Less paper, film and chemicals","Electronic reports and PACS"],["☀️","Renewable Energy","Introduce solar and other renewables where feasible.","Lower carbon emissions","Rooftop solar feasibility study"],["🎓","Staff Awareness","Educate radiographers, doctors, engineers and staff.","Sustained behavior change","Training and shutdown checklists"],["📋","Optimized Protocols","Avoid unnecessary or repeated scans while keeping quality and safety.","Less energy and waste per patient","Referral guidelines and QA"]],
+mT:"Environmental Impact",mP:["Lower carbon emissions","Reduced electricity consumption","Reduced medical waste","Efficient use of natural resources","Sustainable hospital infrastructure","Long-term environmental benefits"],
+stat:"of global net greenhouse gas emissions come from the health sector (published statistic, Health Care Without Harm, 2019, data from 2014).",sn:"Published statistic. The bars in the calculator are illustrative examples, not published data.",
+kT:"Energy Calculator",kW:"Equipment power (kW)",kH:"Operating hours per day",kD:"Operating days per year",kA:"Estimated annual consumption",kM:"Monthly average",kU:"kWh",kS:"Illustrative saving scenarios (assumed % reductions)",kN:"Educational estimate only, not a measured value for any specific scanner. Different equipment has different power consumption; use the manufacturer’s data or a meter.",
+gT:"Green Hospitals",gl:[["☀️","Solar panels"],["💡","Energy-efficient lighting"],["🌡️","Smart HVAC"],["🏗️","Sustainable building design"],["🗂️","Digital medical records"],["♻️","Waste management"],["🩺","Efficient medical equipment"]],gp:"Hospitals can build sustainability into daily routines: energy checks, shutdown policies, digital workflows and staff training.",
+eg:"Green Healthcare in Egypt",egp:"Potential opportunities for Egyptian healthcare facilities (not claims about existing projects):",egl:["Solar energy where roofs and budgets allow","Energy-efficient hospital buildings","Equipment maintenance programs","Staff education on sustainable practice"],
+qT:"Knowledge Quiz",qn:"Question",sc:"Your score",rs:"Restart quiz",nx:"Next",
+rT:"Scientific References",rn:"Links go to the publishers. Please verify the exact documents and dates there; manufacturer technical documentation (MRI/CT service and site-planning guides) should be taken from each vendor.",
+refs:[["Health Care’s Climate Footprint","Health Care Without Harm & Arup","2019","https://noharm-global.org/documents/health-care-climate-footprint-report","Health sector share of global net emissions (4.4%)."],["Climate change and health","World Health Organization","Updated","https://www.who.int/health-topics/climate-change","Links between climate and health systems."],["Radiation protection of patients","International Atomic Energy Agency","Updated","https://www.iaea.org/resources/rpop","Justification and optimization in imaging."],["Energy efficiency","International Energy Agency","Updated","https://www.iea.org/energy-system/energy-efficiency-and-demand","General energy-efficiency background."],["Climate change","UN Environment Programme","Updated","https://www.unep.org/topics/climate-action","Environmental context."],["Lancet Countdown on health and climate change","The Lancet","Annual","https://www.lancetcountdown.org","Peer-reviewed climate and health indicators."]],
+ft:"Educational project. Not medical or engineering advice.",
+Q:[["What does healthcare sustainability balance?",["Only cost cutting","Environment, patient safety, quality and economics","Only new technology","Only recycling"],"Sustainability must protect the environment without compromising safety, quality or economics."],
+["Why must MRI superconducting magnets stay cold?",["For decoration","They need continuous cryogenic cooling; shutdown follows manufacturer procedures","They are noisy","They are cheap to restart"],"Magnets and cryogenics are never switched off without approved procedures."],
+["Which approach helps CT energy and waste most safely?",["Repeating scans","Optimized protocols that avoid unnecessary repeats","Switching off during scans","Ignoring maintenance"],"Optimized protocols keep quality while avoiding extra scans."],
+["How does digital X-ray help the environment?",["It needs no electricity","It reduces film, chemicals and printing","It increases paper","It removes the need for staff"],"Digital imaging cuts film processing chemicals and printing."],
+["Which supporting system uses significant hospital electricity?",["Cooling and HVAC","Door handles","Wall paint","Chairs"],"Cooling and ventilation are major supporting loads."],
+["Which is a renewable energy source for hospitals?",["Solar","Diesel","Coal","Idle equipment"],"Solar can be introduced where feasible."],
+["Which action protects the environment?",["Leaving devices on","Reducing emissions and waste","More printing","Skipping maintenance"],"Cutting emissions and waste lowers impact."],
+["A sustainable imaging protocol should…",["Compromise image quality","Avoid unnecessary exams while keeping diagnostic quality and safety","Skip patient safety","Repeat every scan"],"Sustainability never replaces safety or diagnostic accuracy."],
+["Annual energy (kWh) equals…",["kW × hours/day × days/year","kW + hours","hours ÷ days","kW × 12"],"Power × daily hours × operating days."],
+["Which energy-saving step is safe?",["Cutting power to any device","Manufacturer-approved standby/energy modes","Disabling cooling","Removing maintenance"],"Only approved modes are safe."]],A:[1,1,1,1,0,0,1,1,0,2]},
+ar:{dir:"rtl",nav:["الرئيسية","عن الاستدامة","التصوير الطبي","حلول الطاقة","الأثر البيئي","المستشفيات الخضراء","حاسبة الطاقة","اختبار","المراجع"],sr:"بحث…",lang:"English",
+h1:"الرعاية الصحية الخضراء: نحو مستقبل مستدام للتصوير الطبي",sub:"اكتشف كيف تقلل ممارسات الرعاية الصحية المستدامة استهلاك الطاقة والأثر البيئي، وترفع كفاءة أقسام التصوير الطبي.",b1:"استكشف الاستدامة",b2:"اكتشف حلول الطاقة",slogan:"رعاية صحية أفضل، طاقة أقل، ومستقبل أكثر اخضرارًا.",
+why:"لماذا هي مهمة؟",whyp:"تعمل المستشفيات على مدار الساعة، وتعتمد أقسام التصوير على أجهزة عالية الاستهلاك وأنظمة التبريد الداعمة لها. توفير الطاقة هنا يخفض التكاليف والانبعاثات، دون المساس بسلامة المريض أو دقة التشخيص.",
+aT:"فهم استدامة الرعاية الصحية",aW:"ما هي استدامة الرعاية الصحية؟",aWp:"هي التوازن بين:",bal:["حماية البيئة","الاستهلاك الكفء للطاقة","سلامة المريض","جودة الخدمات الطبية","الاستدامة الاقتصادية"],aI:"لماذا هي مهمة؟",imp:["تزايد استهلاك الطاقة في المستشفيات","الأثر البيئي للمنشآت الصحية","انبعاثات الكربون","احتياجات الأجهزة الطبية من الطاقة","أهمية النظم الصحية المستدامة"],pT:"الركائز الثلاث",
+pil:[["🌍","الاستدامة البيئية","خفض الانبعاثات والنفايات واستهلاك الموارد."],["💰","الاستدامة الاقتصادية","خفض فواتير الطاقة وتكاليف دورة حياة الأجهزة."],["🤝","الاستدامة الاجتماعية","حماية المرضى والعاملين وتوفير رعاية موثوقة للمجتمع."]],
+iT:"الاستدامة في التصوير الطبي",ex:"أهم النقاط",so:"حلول الاستدامة",
+warn:"⚠ يجب ألا تُطفأ مغانط الرنين المغناطيسي وأنظمة التبريد المبرّد (الكريوجينية) إلا باتباع الإجراءات المعتمدة من الشركة المصنّعة.",
+mods:[["الرنين المغناطيسي MRI","🧲",["استهلاك كهربائي مرتفع إجمالًا","المغانط فائقة التوصيل تحتاج إلى تبريد وتشغيل مستمر","التبريد والتكييف يضيفان حملًا كبيرًا","يختلف الاستهلاك بين وضعي المسح والانتظار"],["تحسين تبريد الغرفة","مراقبة استهلاك الكهرباء","استخدام أوضاع توفير الطاقة المعتمدة","الصيانة الوقائية","تجنب التوقف غير الضروري"]],
+["الأشعة المقطعية CT","🌀",["تُستهلك الكهرباء أثناء المسح ووضع الانتظار","تختلف احتياجات الطاقة حسب طراز الجهاز","تكرار الفحوصات يزيد الأثر البيئي"],["تحسين بروتوكولات المسح","تجنب إعادة الفحص غير الضرورية","إدارة مناسبة للطاقة","الصيانة الوقائية","تنظيم سير العمل"]],
+["الأشعة السينية X-ray","🩻",["تختلف احتياجات الطاقة حسب نوع الجهاز","التصوير الرقمي يغني عن الأفلام ومواد التحميض","تقليل الطباعة يقلل النفايات"],["تخزين الصور رقميًا","التقارير الإلكترونية","تقليل الورق والأفلام","إجراءات الإيقاف السليمة"]],
+["الموجات فوق الصوتية","📡",["احتياجات كهربائية أقل عمومًا","تتوفر أجهزة محمولة","استهلاك وضع الانتظار محسوب","يعتمد العمر الافتراضي على الصيانة"],["أجهزة موفرة للطاقة","إدارة سليمة للبطارية","الصيانة الوقائية","الاستخدام المسؤول"]]],
+cT:"مقارنة وصفية (اضغط على عمود)",cn:"لا نعرض أرقام كيلوواط ساعة دقيقة، لأن الاستهلاك يختلف حسب الطراز والاستخدام. راجع مواصفات الشركة المصنّعة.",
+ch:["","MRI","CT","X-ray","الموجات فوق الصوتية"],cr:[["الإشعاع المؤين","لا","نعم","نعم","لا"],["الحاجة للطاقة المستمرة","نعم (تبريد المغناطيس)","أوضاع انتظار","أقل","منخفضة، وتتوفر أجهزة محمولة"],["حمل التبريد والتكييف","مرتفع","كبير","متوسط","منخفض"],["أهم وسيلة للتوفير","أوضاع الطاقة المعتمدة والتكييف","البروتوكولات وتجنب الإعادة","سير العمل الرقمي","العناية بالبطارية والصيانة"]],
+eT:"أين تُستهلك الطاقة في قسم التصوير؟",eD:"الطاقة المباشرة تستهلكها الأجهزة نفسها، أما طاقة البنية الداعمة فتشغّل ما يُبقيها تعمل: التبريد والتهوية والإضاءة وتقنية المعلومات. اضغط على أي نظام.",
+sys:[["أجهزة التصوير","d","طاقة مباشرة أثناء المسح ووضع الانتظار."],["التكييف والتهوية","i","يحافظ على الظروف المطلوبة للغرف والأجهزة."],["أنظمة التبريد","i","وحدات التبريد ودوائره، وهي حيوية للرنين المغناطيسي."],["الإضاءة","i","يمكن خفضها بالإضاءة الكفؤة وأنظمة التحكم."],["الحواسيب ومحطات العمل","d","محطات الاستحواذ والتقارير."],["PACS والتخزين","i","خوادم ومراكز بيانات حفظ الصور."]],dl:"أجهزة مباشرة",il:"بنية داعمة",
+sT:"كيف نقلل استهلاك الطاقة في الرعاية الصحية؟",bn:"الفائدة البيئية",ap:"التطبيق في المستشفى",
+str:[["💡","الإدارة الذكية للطاقة","مراقبة الاستهلاك وتحديد الهدر.","خفض الطلب على الكهرباء","عدادات فرعية لغرف التصوير"],["⚙️","التشغيل الكفء للأجهزة","استخدام أوضاع الانتظار والسكون المعتمدة.","تقليل الاستهلاك أثناء الخمول","سياسة مكتوبة للإيقاف والانتظار"],["❄️","تحسين التكييف والتهوية","رفع كفاءة التبريد دون المساس بالاحتياجات السريرية.","خفض حمل التبريد","مراجعة نقاط الضبط مع المهندسين"],["🔧","الصيانة الوقائية","صيانة الأجهزة والتبريد والمعدات الكهربائية.","أعطال أقل وعمر أطول","خطط صيانة دورية"],["🖥️","التحول الرقمي","تقليل الطباعة والأفلام.","ورق وأفلام ومواد كيميائية أقل","تقارير إلكترونية ونظام PACS"],["☀️","الطاقة المتجددة","إدخال الطاقة الشمسية وغيرها حيثما أمكن.","انبعاثات كربون أقل","دراسة جدوى للخلايا الشمسية على الأسطح"],["🎓","التوعية","تثقيف الفنيين والأطباء والمهندسين والعاملين.","تغيير مستدام للسلوك","تدريب وقوائم تحقق للإيقاف"],["📋","تحسين بروتوكولات الفحص","تجنب الفحوصات غير الضرورية والمكررة مع الحفاظ على الجودة والسلامة.","طاقة ونفايات أقل لكل مريض","إرشادات الإحالة وضمان الجودة"]],
+mT:"الأثر البيئي",mP:["خفض انبعاثات الكربون","تقليل استهلاك الكهرباء","تقليل النفايات الطبية","الاستخدام الكفء للموارد الطبيعية","بنية تحتية مستدامة للمستشفيات","فوائد بيئية طويلة الأمد"],
+stat:"من الانبعاثات العالمية الصافية لغازات الاحتباس الحراري تأتي من القطاع الصحي (إحصاء منشور: Health Care Without Harm، 2019، بيانات 2014).",sn:"إحصاء منشور. أما أشرطة الحاسبة فهي أمثلة توضيحية وليست بيانات منشورة.",
+kT:"حاسبة الطاقة",kW:"قدرة الجهاز (كيلوواط)",kH:"ساعات التشغيل يوميًا",kD:"أيام التشغيل سنويًا",kA:"الاستهلاك السنوي المقدّر",kM:"المتوسط الشهري",kU:"كيلوواط ساعة",kS:"سيناريوهات توفير توضيحية (نسب افتراضية)",kN:"تقدير تعليمي فقط، وليس قيمة مقاسة لجهاز بعينه. تختلف الأجهزة في استهلاكها؛ استخدم بيانات الشركة المصنّعة أو عدّادًا.",
+gT:"المستشفيات الخضراء",gl:[["☀️","ألواح شمسية"],["💡","إضاءة موفرة للطاقة"],["🌡️","تكييف ذكي"],["🏗️","تصميم مبانٍ مستدامة"],["🗂️","سجلات طبية رقمية"],["♻️","إدارة النفايات"],["🩺","أجهزة طبية كفؤة"]],gp:"يمكن للمستشفيات دمج الاستدامة في عملياتها اليومية: فحص الطاقة وسياسات الإيقاف والعمل الرقمي وتدريب العاملين.",
+eg:"الرعاية الصحية الخضراء في مصر",egp:"فرص محتملة للمنشآت الصحية المصرية (وليست ادعاءً بوجود مشروعات قائمة):",egl:["الطاقة الشمسية حيث تسمح الأسطح والميزانيات","مبانٍ مستشفيات موفرة للطاقة","برامج صيانة الأجهزة","تثقيف العاملين بالممارسات المستدامة"],
+qT:"اختبار المعرفة",qn:"السؤال",sc:"نتيجتك",rs:"إعادة الاختبار",nx:"التالي",
+rT:"المراجع العلمية",rn:"الروابط تؤدي إلى الجهات الناشرة. يرجى التحقق من الوثائق والتواريخ الدقيقة هناك؛ أما الوثائق الفنية للأجهزة (أدلة الخدمة وتجهيز الموقع) فتؤخذ من كل شركة مصنّعة.",
+refs:[["البصمة المناخية للرعاية الصحية","Health Care Without Harm وArup","2019","https://noharm-global.org/documents/health-care-climate-footprint-report","نسبة القطاع الصحي من الانبعاثات الصافية عالميًا (4.4%)."],["تغير المناخ والصحة","منظمة الصحة العالمية","محدّثة","https://www.who.int/health-topics/climate-change","العلاقة بين المناخ والنظم الصحية."],["الوقاية من الإشعاع للمرضى","الوكالة الدولية للطاقة الذرية","محدّثة","https://www.iaea.org/resources/rpop","التبرير والتحسين في التصوير."],["كفاءة الطاقة","وكالة الطاقة الدولية","محدّثة","https://www.iea.org/energy-system/energy-efficiency-and-demand","خلفية عامة عن كفاءة الطاقة."],["تغير المناخ","برنامج الأمم المتحدة للبيئة","محدّثة","https://www.unep.org/topics/climate-action","السياق البيئي."],["Lancet Countdown: الصحة وتغير المناخ","The Lancet","سنوي","https://www.lancetcountdown.org","مؤشرات محكّمة للمناخ والصحة."]],
+ft:"مشروع تعليمي. ليس نصيحة طبية أو هندسية.",
+Q:[["ما الذي توازن بينه استدامة الرعاية الصحية؟",["خفض التكلفة فقط","البيئة وسلامة المريض والجودة والاقتصاد","التقنية الجديدة فقط","إعادة التدوير فقط"],"يجب حماية البيئة دون المساس بالسلامة أو الجودة أو الاقتصاد."],
+["لماذا يجب إبقاء مغانط MRI فائقة التوصيل باردة؟",["للزينة","تحتاج تبريدًا مستمرًا، ويتم الإيقاف وفق إجراءات الشركة المصنّعة","لأنها مزعجة","لأن إعادة تشغيلها رخيصة"],"لا تُطفأ المغانط والتبريد إلا بالإجراءات المعتمدة."],
+["أي نهج يساعد CT على توفير الطاقة والنفايات بأمان؟",["تكرار الفحوصات","بروتوكولات محسّنة تتجنب الإعادة غير الضرورية","إطفاء الجهاز أثناء المسح","إهمال الصيانة"],"البروتوكولات المحسّنة تحافظ على الجودة وتتجنب الفحوصات الزائدة."],
+["كيف يفيد التصوير الرقمي بالأشعة السينية البيئة؟",["لا يحتاج كهرباء","يقلل الأفلام والمواد الكيميائية والطباعة","يزيد الورق","يلغي الحاجة للعاملين"],"التصوير الرقمي يقلل مواد التحميض والطباعة."],
+["أي نظام داعم يستهلك كهرباء كبيرة في المستشفى؟",["التبريد والتكييف","مقابض الأبواب","طلاء الجدران","الكراسي"],"التبريد والتهوية من أكبر الأحمال الداعمة."],
+["أي مما يلي مصدر طاقة متجددة للمستشفيات؟",["الشمس","الديزل","الفحم","أجهزة خاملة"],"يمكن إدخال الطاقة الشمسية حيثما أمكن."],
+["أي إجراء يحمي البيئة؟",["ترك الأجهزة تعمل","خفض الانبعاثات والنفايات","زيادة الطباعة","تجاهل الصيانة"],"خفض الانبعاثات والنفايات يقلل الأثر."],
+["يجب أن يقوم بروتوكول التصوير المستدام على…",["التضحية بجودة الصورة","تجنب الفحوصات غير الضرورية مع الحفاظ على الجودة والسلامة","إهمال السلامة","تكرار كل فحص"],"الاستدامة لا تحل محل السلامة ودقة التشخيص."],
+["الطاقة السنوية (كيلوواط ساعة) تساوي…",["القدرة × ساعات اليوم × أيام السنة","القدرة + الساعات","الساعات ÷ الأيام","القدرة × 12"],"القدرة × ساعات التشغيل اليومية × أيام التشغيل."],
+["أي خطوة لتوفير الطاقة تُعد آمنة؟",["قطع الكهرباء عن أي جهاز","أوضاع الانتظار والطاقة المعتمدة من المصنّع","تعطيل التبريد","إلغاء الصيانة"],"الأوضاع المعتمدة فقط هي الآمنة."]]}};
+L.ar.A=L.en.A;
+const ids=["home","about","imaging","solutions","impact","hospitals","calc","quiz","refs"];
+const HI=["🌱","🩻","⚡","🌍","🏥","🧮","🧠","📚"];
+let lang="ar",qi=0,score=0,done=false,sel=null,cv={p:1.5,h:12,d:300},cmpCol=-1;
+const $=s=>document.querySelector(s);
+const ul=a=>"<ul>"+a.map(x=>"<li>"+x+"</li>").join("")+"</ul>";
+function render(){
+const t=L[lang];document.documentElement.lang=lang;document.documentElement.dir=t.dir;
+$("#nav").innerHTML="<b>🌿 Green Healthcare</b>"+ids.map((id,i)=>`<a href="#${id}">${t.nav[i]}</a>`).join("")+`<input id="sr" type="search" placeholder="${t.sr}" aria-label="${t.sr}"><button class="btn sm" id="lg">${t.lang}</button>`;
+$("#lg").onclick=()=>{lang=lang=="ar"?"en":"ar";render()};
+$("#sr").oninput=e=>{const v=e.target.value.toLowerCase().trim();if(!v)return;const s=[...document.querySelectorAll("main>section.pg")].find(s=>s.textContent.toLowerCase().includes(v));if(s)location.hash=s.id};
+const m=t.mods;
+$("#app").innerHTML=`
+<header class="hero" id="home"><span class="leaf" style="top:10%;inset-inline-end:8%">🍃</span><span class="leaf" style="bottom:12%;inset-inline-end:25%;animation-delay:2s">🌱</span>
+<div class="hg"><div><h1>${t.h1}</h1><p>${t.sub}</p>
+<a class="btn w" href="#about">${t.b1}</a> <a class="btn o" href="#solutions">${t.b2}</a><p class="slg">${t.slogan}</p></div><svg class="hs" viewBox="0 0 400 340" aria-hidden="true"><circle cx="325" cy="62" r="34" fill="#ffd76a"/><circle cx="325" cy="62" r="48" fill="#ffd76a" opacity=".25"/><polyline class="ecg" points="20,70 70,70 85,40 100,100 115,70 190,70" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity=".8"/><ellipse cx="200" cy="306" rx="185" ry="18" fill="#fff" opacity=".18"/><rect x="105" y="120" width="190" height="186" rx="14" fill="#fff"/><rect x="150" y="98" width="100" height="30" rx="8" fill="#E9F7F0"/><rect x="192" y="134" width="16" height="48" rx="3" fill="#167A59"/><rect x="176" y="150" width="48" height="16" rx="3" fill="#167A59"/><g fill="#EAF3FB"><rect x="122" y="200" width="30" height="26" rx="5"/><rect x="248" y="200" width="30" height="26" rx="5"/><rect x="122" y="240" width="30" height="26" rx="5"/><rect x="248" y="240" width="30" height="26" rx="5"/><rect x="165" y="200" width="30" height="26" rx="5"/><rect x="205" y="200" width="30" height="26" rx="5"/></g><rect x="178" y="256" width="44" height="50" rx="8" fill="#20A477"/><polygon points="112,120 158,120 168,100 122,100" fill="#2b7cb8" stroke="#fff" stroke-width="2"/><polygon points="242,120 288,120 278,100 232,100" fill="#2b7cb8" stroke="#fff" stroke-width="2"/><circle cx="56" cy="246" r="36" fill="none" stroke="#fff" stroke-width="15"/><circle cx="56" cy="246" r="11" fill="#0f2a22" opacity=".5"/><rect x="14" y="288" width="84" height="8" rx="4" fill="#fff" opacity=".85"/><rect x="341" y="252" width="9" height="54" fill="#0f4d38"/><circle cx="346" cy="236" r="32" fill="#7be0b0"/><circle cx="322" cy="262" r="22" fill="#20A477"/></svg></div></header>
+<section id="hm"><div class="w"><div class="g">${ids.slice(1).map((id,i)=>`<a class="card hmc" href="#${id}"><div class="ic">${HI[i]}</div><h3>${t.nav[i+1]}</h3></a>`).join("")}</div></div></section>
+<section id="about"><div class="w rv"><h2>${t.aT}</h2>
+<div class="card"><h3>${t.why}</h3><p>${t.whyp}</p></div><br>
+<div class="g"><div class="card"><h3>${t.aW}</h3><p>${t.aWp}</p>${ul(t.bal)}</div><div class="card"><h3>${t.aI}</h3>${ul(t.imp)}</div></div>
+<h3>${t.pT}</h3><div class="g">${t.pil.map(p=>`<div class="card"><div class="ic">${p[0]}</div><h3>${p[1]}</h3><p class="mu">${p[2]}</p></div>`).join("")}</div></div></section>
+<section id="imaging"><div class="w rv"><h2>${t.iT}</h2><div class="warn">${t.warn}</div>
+<div class="tabs" role="group">${m.map((x,i)=>`<button data-m="${i}" aria-pressed="${i==0}">${x[1]} ${x[0]}</button>`).join("")}</div><div id="mod"></div>
+<h3>${t.cT}</h3><div class="ov"><table id="cmp"></table></div><p class="mu">${t.cn}</p></div></section>
+<section id="solutions"><div class="w rv"><h2>${t.eT}</h2><p>${t.eD}</p>
+<div class="g">${t.sys.map((s,i)=>`<button class="sys ${s[1]}" data-s="${i}" aria-pressed="false"><span class="tag ${s[1]}">${s[1]=="d"?t.dl:t.il}</span><h3>${s[0]}</h3><span class="mu" hidden>${s[2]}</span></button>`).join("")}</div>
+<h2 style="margin-top:40px">${t.sT}</h2><div class="g">${t.str.map(s=>`<div class="card"><div class="ic">${s[0]}</div><h3>${s[1]}</h3><p>${s[2]}</p><p><b>${t.bn}:</b> ${s[3]}</p><p><b>${t.ap}:</b> ${s[4]}</p></div>`).join("")}</div></div></section>
+<section id="impact"><div class="w rv"><h2>${t.mT}</h2><div class="g">
+<div class="card"><div class="big"><span class="cnt" data-to="4.4">0</span>%</div><p>${t.stat}</p><p class="mu">${t.sn}</p></div>
+<div class="card">${ul(t.mP)}</div></div></div></section>
+<section id="hospitals"><div class="w rv"><h2>${t.gT}</h2><p>${t.gp}</p><div class="g">${t.gl.map(x=>`<div class="card"><div class="ic">${x[0]}</div><b>${x[1]}</b></div>`).join("")}</div>
+<div class="card" style="margin-top:20px"><h3>${t.eg}</h3><p>${t.egp}</p>${ul(t.egl)}</div></div></section>
+<section id="calc"><div class="w rv"><h2>${t.kT}</h2><div class="g"><div class="card">
+<label>${t.kW}<input type="number" min="0" step="0.1" id="cp" value="${cv.p}"></label><label>${t.kH}<input type="number" min="0" max="24" id="ch" value="${cv.h}"></label><label>${t.kD}<input type="number" min="0" max="366" id="cd" value="${cv.d}"></label></div>
+<div class="card" id="cres"></div></div><p class="mu">${t.kN}</p></div></section>
+<section id="quiz"><div class="w rv"><h2>${t.qT}</h2><div class="card" id="qb"></div></div></section>
+<section id="refs"><div class="w rv"><h2>${t.rT}</h2><p class="mu">${t.rn}</p><div class="g">${t.refs.map(r=>`<div class="card"><h3>${r[0]}</h3><p>${r[1]} · ${r[2]}</p><p>${r[4]}</p><a href="${r[3]}" target="_blank" rel="noopener noreferrer">${r[3].replace("https://","")}</a></div>`).join("")}</div></div></section>
+<footer><p>${t.slogan}</p><p>${t.ft}</p></footer>`;
+const showMod=i=>{const x=m[i];$("#mod").innerHTML=`<div class="g"><div class="card"><h3>${t.ex}</h3>${ul(x[2])}</div><div class="card"><h3>${t.so}</h3>${ul(x[3])}</div></div>`;document.querySelectorAll("[data-m]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.m==i))};
+showMod(0);document.querySelectorAll("[data-m]").forEach(b=>b.onclick=()=>showMod(+b.dataset.m));
+const cmp=()=>{$("#cmp").innerHTML="<tr>"+t.ch.map((h,j)=>`<th data-c="${j}" class="${j==cmpCol?"hl":""}">${h}</th>`).join("")+"</tr>"+t.cr.map(r=>"<tr>"+r.map((c,j)=>j?`<td class="${j==cmpCol?"hl":""}">${c}</td>`:`<th>${c}</th>`).join("")+"</tr>").join("");document.querySelectorAll("th[data-c]").forEach(h=>h.onclick=()=>{cmpCol=+h.dataset.c==cmpCol?-1:+h.dataset.c;cmp()})};cmp();
+document.querySelectorAll(".sys").forEach(b=>b.onclick=()=>{const p=b.getAttribute("aria-pressed")=="true";b.setAttribute("aria-pressed",!p);b.lastElementChild.hidden=p});
+const calc=()=>{cv={p:+$("#cp").value||0,h:+$("#ch").value||0,d:+$("#cd").value||0};const a=cv.p*cv.h*cv.d,f=n=>Math.round(n).toLocaleString(lang=="ar"?"ar-EG":"en-US");
+$("#cres").innerHTML=`<p>${t.kA}</p><div class="big">${f(a)} <small>${t.kU}</small></div><p>${t.kM}: <b>${f(a/12)}</b> ${t.kU}</p><p class="mu">${t.kS}</p>`+[0,10,20,30].map(r=>`<div class="bar" style="width:${Math.max(12,100-r)}%">${r?"−"+r+"%":"0%"}: ${f(a*(1-r/100))}</div>`).join("")};
+["cp","ch","cd"].forEach(i=>$("#"+i).oninput=calc);calc();
+quiz();obs();}
+function quiz(){const t=L[lang],Q=t.Q,b=$("#qb");
+if(done){b.innerHTML=`<h3>${t.sc}: ${score} / ${Q.length}</h3><button class="btn" id="rs">${t.rs}</button>`;$("#rs").onclick=()=>{qi=0;score=0;done=false;sel=null;quiz()};return}
+const q=Q[qi];b.innerHTML=`<p>${t.qn} ${qi+1} / ${Q.length}</p><div class="prog"><i style="width:${(qi+(sel!=null))/Q.length*100}%"></i></div><h3>${q[0]}</h3>`+q[1].map((o,i)=>`<button class="opt ${sel!=null?(i==L.en.A[qi]?"ok":i==sel?"no":""):""}" data-o="${i}" ${sel!=null?"disabled":""}>${o}</button>`).join("")+(sel!=null?`<p><b>${sel==L.en.A[qi]?"✔":"✘"}</b> ${q[2]}</p><button class="btn" id="nx">${t.nx}</button>`:"");
+document.querySelectorAll(".opt").forEach(o=>o.onclick=()=>{sel=+o.dataset.o;if(sel==L.en.A[qi])score++;quiz()});
+if(sel!=null)$("#nx").onclick=()=>{sel=null;qi++;if(qi>=Q.length)done=true;quiz()}}
+function obs(){const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add("on");e.target.querySelectorAll(".cnt").forEach(c=>{const to=+c.dataset.to;let s=null;const st=ts=>{s=s||ts;const p=Math.min((ts-s)/1200,1);c.textContent=(to*p).toFixed(1);if(p<1)requestAnimationFrame(st)};requestAnimationFrame(st)});io.unobserve(e.target)}),{threshold:.15});document.querySelectorAll(".rv").forEach(e=>io.observe(e))}
+const tb=$("#top");tb.onclick=()=>scrollTo({top:0,behavior:"smooth"});addEventListener("scroll",()=>tb.style.display=scrollY>500?"block":"none");
+function deco(){const t=L[lang];document.querySelectorAll("main>section").forEach(s=>{if(s.id=="hm")return;const i=ids.indexOf(s.id),w=s.querySelector(".w"),n=ids[i+1];s.classList.add("pg");w.insertAdjacentHTML("afterbegin",`<a class="btn o sm back" href="#home">🏠 ${t.nav[0]}</a>`);w.insertAdjacentHTML("beforeend",`<div class="pager">${i>1?`<a class="btn o sm" href="#${ids[i-1]}">${t.nav[i-1]}</a>`:"<span></span>"}${n?`<a class="btn sm" href="#${n}">${t.nav[i+1]}</a>`:"<span></span>"}</div>`)})}
+function route(){const h=location.hash.slice(1),p=ids.includes(h)?h:"home";document.querySelectorAll("main>header,main>section").forEach(e=>e.hidden=!(e.id==p||(p=="home"&&e.id=="hm")));document.querySelectorAll("#nav a").forEach(a=>a.getAttribute("href")=="#"+p?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"))}
+const _r=render;render=function(){_r();deco();route()};
+addEventListener("hashchange",()=>{route();scrollTo(0,0)});
+render();
+</script>
+</body>
+</html>
